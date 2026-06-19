@@ -1,0 +1,22 @@
+# Ignore saved Google Search HTML pages and their asset folders
+images/ducks video.html
+images/ducks video_files/
+images/farmview video.html
+images/farmview video_files/
+images/farmview video_files.mp4/
+
+# Ignore AI-generated images (replaced with real ones)
+images/hero-resort.png
+images/infinity-pool.png
+images/restaurant-dining.png
+images/room-lakeside.png
+images/spa-wellness.png
+images/villa-cottage.png
+images/wedding-venue.png
+
+# Ignore h2d design file
+*.h2d
+
+# OS files
+.DS_Store
+Thumbs.db
