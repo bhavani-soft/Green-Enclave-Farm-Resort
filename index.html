@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Green Farm & Resort | Luxury Farmstay & Wedding Destination</title>
+  <meta name="description" content="Experience luxury at Green Farm & Resort. Perfect for weddings & getaways with lakeside rooms, infinity pool, fine dining & world-class amenities surrounded by nature.">
+  <meta property="og:title" content="Green Farm & Resort | Luxury Farmstay & Wedding Destination">
+  <meta property="og:description" content="Experience luxury at Green Farm & Resort. Perfect for weddings & getaways with lakeside rooms, infinity pool, fine dining & world-class amenities surrounded by nature.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-logo">GREEN FARM & RESORT</div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo" id="site-logo">
+          Green <span>Farm</span> & Resort
+        </a>
+        <nav class="nav-menu" id="nav-menu">
+          <a href="#home" class="active" id="nav-home">Home</a>
+          <a href="#about" id="nav-about">About</a>
+          <a href="#rooms" id="nav-rooms">Rooms</a>
+          <a href="#amenities" id="nav-amenities">Amenities</a>
+          <a href="#gallery" id="nav-gallery">Gallery</a>
+          <a href="#experiences" id="nav-experiences">Experiences</a>
+          <a href="#testimonials" id="nav-testimonials">Reviews</a>
+          <a href="#contact" class="nav-cta" id="nav-book">Book Now</a>
+        </nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero-resort.png" alt="Green Farm & Resort luxury aerial view" loading="eager">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Welcome to Paradise</p>
+      <h1 class="hero-title">Where Luxury Meets Nature</h1>
+      <p class="hero-description">Escape to a world of tranquility at Green Farm & Resort — nestled in lush green landscapes, offering an unforgettable blend of luxury, nature, and warm hospitality.</p>
+      <div class="hero-buttons">
+        <a href="#rooms" class="btn btn-primary" id="hero-explore">Explore Rooms</a>
+        <a href="#about" class="btn btn-outline" id="hero-discover">Discover More</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Booking Bar -->
+  <div class="booking-bar" id="booking-bar">
+    <div class="container">
+      <form class="booking-form" id="booking-form">
+        <div class="booking-field">
+          <label for="checkin">Check In</label>
+          <input type="date" id="checkin" name="checkin">
+        </div>
+        <div class="booking-field">
+          <label for="checkout">Check Out</label>
+          <input type="date" id="checkout" name="checkout">
+        </div>
+        <div class="booking-field">
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests">
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5+ Guests</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label for="room-type">Room Type</label>
+          <select id="room-type" name="room-type">
+            <option value="any">Any Room</option>
+            <option value="deluxe">Deluxe Room</option>
+            <option value="villa">Private Villa</option>
+            <option value="cottage">Lakeside Cottage</option>
+            <option value="suite">Royal Suite</option>
+          </select>
+        </div>
+        <div class="booking-submit">
+          <button type="submit" class="btn btn-primary" id="booking-submit-btn">Check Availability</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="section section-cream" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal-left">
+          <img src="images/infinity-pool.png" alt="Infinity pool overlooking green hills at Green Farm Resort">
+        </div>
+        <div class="about-content reveal-right">
+          <span class="subtitle">About Us</span>
+          <h2>A Sanctuary of Serenity & Luxury</h2>
+          <p>Green Farm & Resort is more than just a destination — it's an experience that awakens your senses. Surrounded by lush tropical gardens, pristine lakes, and misty hills, our resort offers a perfect blend of rustic charm and modern luxury.</p>
+          <p>From our infinity pool with breathtaking views to our farm-to-table dining experiences, every moment here is designed to create lasting memories. Whether you're seeking a romantic getaway, a family adventure, or the perfect wedding venue, we make every stay extraordinary.</p>
+          <a href="#rooms" class="btn btn-outline-dark" id="about-cta">View Our Rooms</a>
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Luxury Rooms</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">25</div>
+              <div class="stat-label">Acres of Green</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">4.9</div>
+              <div class="stat-label">Guest Rating</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Happy Weddings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms Section -->
+  <section class="section" id="rooms">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="subtitle">Accommodations</span>
+        <h2>Luxurious Rooms & Villas</h2>
+        <div class="divider"></div>
+        <p>Each room is thoughtfully designed to offer the perfect balance of comfort and elegance, with stunning views of the surrounding landscape.</p>
+      </div>
+      <div class="rooms-grid">
+        <!-- Room 1 -->
+        <div class="room-card reveal" id="room-card-1">
+          <div class="room-card-image">
+            <img src="images/room-lakeside.png" alt="Deluxe Lakeside Room with panoramic views">
+            <div class="room-card-overlay"></div>
+            <div class="room-card-content">
+              <span class="room-card-subtitle">Premium</span>
+              <h3 class="room-card-title">Lakeside Deluxe</h3>
+              <div class="room-card-features">
+                <span>🛏 King Bed</span>
+                <span>👁 Lake View</span>
+                <span>📐 450 sq ft</span>
+              </div>
+              <div class="room-card-price">₹8,500 <small>/ night</small></div>
+            </div>
+          </div>
+        </div>
+        <!-- Room 2 -->
+        <div class="room-card reveal" id="room-card-2">
+          <div class="room-card-image">
+            <img src="images/villa-cottage.png" alt="Private Villa surrounded by tropical gardens">
+            <div class="room-card-overlay"></div>
+            <div class="room-card-content">
+              <span class="room-card-subtitle">Exclusive</span>
+              <h3 class="room-card-title">Private Villa</h3>
+              <div class="room-card-features">
+                <span>🛏 2 Bedrooms</span>
+                <span>🌿 Garden</span>
+                <span>📐 1200 sq ft</span>
+              </div>
+              <div class="room-card-price">₹18,000 <small>/ night</small></div>
+            </div>
+          </div>
+        </div>
+        <!-- Room 3 -->
+        <div class="room-card reveal" id="room-card-3">
+          <div class="room-card-image">
+            <img src="images/spa-wellness.png" alt="Royal Suite with spa and wellness amenities">
+            <div class="room-card-overlay"></div>
+            <div class="room-card-content">
+              <span class="room-card-subtitle">Ultra Luxury</span>
+              <h3 class="room-card-title">Royal Suite</h3>
+              <div class="room-card-features">
+                <span>🛏 Master Suite</span>
+                <span>🧖 Private Spa</span>
+                <span>📐 2000 sq ft</span>
+              </div>
+              <div class="room-card-price">₹35,000 <small>/ night</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Amenities Section -->
+  <section class="section" id="amenities" style="padding: 0;">
+    <div class="amenities-wrapper">
+      <div class="amenities-image reveal-left">
+        <img src="images/spa-wellness.png" alt="Resort spa and wellness center">
+      </div>
+      <div class="amenities-content reveal-right">
+        <span class="subtitle" style="color: var(--color-primary-light);">What We Offer</span>
+        <h2>World-Class Amenities</h2>
+        <div class="amenities-list">
+          <div class="amenity-item">
+            <div class="amenity-icon">🏊</div>
+            <div class="amenity-text">
+              <h4>Infinity Pool</h4>
+              <p>Swim with a panoramic view of valleys and hills</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">🧖</div>
+            <div class="amenity-text">
+              <h4>Luxury Spa</h4>
+              <p>Rejuvenate with traditional & modern therapies</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">🍽</div>
+            <div class="amenity-text">
+              <h4>Fine Dining</h4>
+              <p>Farm-to-table cuisine with lakeside views</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">🏋</div>
+            <div class="amenity-text">
+              <h4>Fitness Center</h4>
+              <p>State-of-the-art gym and yoga sessions</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">🎉</div>
+            <div class="amenity-text">
+              <h4>Event Spaces</h4>
+              <p>Stunning venues for weddings & celebrations</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">🌿</div>
+            <div class="amenity-text">
+              <h4>Nature Trails</h4>
+              <p>Guided walks through lush green farms</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section section-cream" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="subtitle">Gallery</span>
+        <h2>Moments at Green Farm</h2>
+        <div class="divider"></div>
+        <p>Glimpses of the extraordinary experiences that await you at our resort.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" id="gallery-1">
+          <img src="images/hero-resort.png" alt="Aerial view of Green Farm Resort">
+        </div>
+        <div class="gallery-item reveal" id="gallery-2">
+          <img src="images/infinity-pool.png" alt="Infinity pool at sunset">
+        </div>
+        <div class="gallery-item reveal" id="gallery-3">
+          <img src="images/restaurant-dining.png" alt="Fine dining restaurant">
+        </div>
+        <div class="gallery-item reveal" id="gallery-4">
+          <img src="images/villa-cottage.png" alt="Private villa cottage">
+        </div>
+        <div class="gallery-item reveal" id="gallery-5">
+          <img src="images/wedding-venue.png" alt="Wedding venue by the lake">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiences Section -->
+  <section class="section" id="experiences">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="subtitle">Curated Experiences</span>
+        <h2>Create Unforgettable Memories</h2>
+        <div class="divider"></div>
+        <p>From adventure to relaxation, every experience at Green Farm is crafted to perfection.</p>
+      </div>
+      <div class="experiences-grid">
+        <div class="experience-card reveal" id="exp-wedding">
+          <div class="experience-icon">💒</div>
+          <h3>Dream Weddings</h3>
+          <p>Lakeside ceremonies, starlit receptions, and dedicated wedding planners to make your special day truly magical.</p>
+        </div>
+        <div class="experience-card reveal" id="exp-wellness">
+          <div class="experience-icon">🧘</div>
+          <h3>Wellness Retreats</h3>
+          <p>Reconnect with yourself through yoga sessions, meditation, spa treatments, and nature therapy programs.</p>
+        </div>
+        <div class="experience-card reveal" id="exp-adventure">
+          <div class="experience-icon">🚣</div>
+          <h3>Adventure Activities</h3>
+          <p>Kayaking, trekking, rock climbing, and farm tours — perfect for the adventurous soul in you.</p>
+        </div>
+        <div class="experience-card reveal" id="exp-culinary">
+          <div class="experience-icon">👨‍🍳</div>
+          <h3>Culinary Journeys</h3>
+          <p>Farm-to-fork dining experiences, cooking classes, and special chef's table events with local flavors.</p>
+        </div>
+        <div class="experience-card reveal" id="exp-corporate">
+          <div class="experience-icon">🏢</div>
+          <h3>Corporate Events</h3>
+          <p>Host impactful offsites, conferences, and team-building events in our state-of-the-art facilities.</p>
+        </div>
+        <div class="experience-card reveal" id="exp-nature">
+          <div class="experience-icon">🌅</div>
+          <h3>Sunrise & Sunset</h3>
+          <p>Witness breathtaking sunrises over misty hills and golden sunsets by the lakeside every single day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section section-cream" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="subtitle">Guest Reviews</span>
+        <h2>What Our Guests Say</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="testimonials-slider reveal" id="testimonials-slider">
+        <div class="testimonial-item active" id="testimonial-1">
+          <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+          <p class="testimonial-quote">An absolutely magical experience. The lakeside villa was stunning, and the staff went above and beyond to make our anniversary trip unforgettable. We'll definitely be back!</p>
+          <p class="testimonial-author">Priya & Rahul Sharma</p>
+          <p class="testimonial-role">Anniversary Celebration</p>
+        </div>
+        <div class="testimonial-item" id="testimonial-2">
+          <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+          <p class="testimonial-quote">We hosted our wedding here and it was a dream come true. The venues, the food, and the ambience — everything was absolutely perfect. Our guests are still talking about it!</p>
+          <p class="testimonial-author">Ananya & Vikram Patel</p>
+          <p class="testimonial-role">Wedding Celebration</p>
+        </div>
+        <div class="testimonial-item" id="testimonial-3">
+          <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+          <p class="testimonial-quote">The perfect escape from city life. Waking up to the sound of birds, swimming in the infinity pool, and enjoying farm-fresh meals — this place is paradise on earth.</p>
+          <p class="testimonial-author">Aditya Krishnan</p>
+          <p class="testimonial-role">Weekend Getaway</p>
+        </div>
+        <div class="testimonial-item" id="testimonial-4">
+          <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+          <p class="testimonial-quote">Our corporate offsite at Green Farm was outstanding. The facilities are world-class and the natural setting created the ideal environment for creative thinking and team building.</p>
+          <p class="testimonial-author">Meera Deshmukh</p>
+          <p class="testimonial-role">Corporate Offsite</p>
+        </div>
+        <div class="testimonial-dots" id="testimonial-dots">
+          <button class="testimonial-dot active" data-index="0" aria-label="Testimonial 1"></button>
+          <button class="testimonial-dot" data-index="1" aria-label="Testimonial 2"></button>
+          <button class="testimonial-dot" data-index="2" aria-label="Testimonial 3"></button>
+          <button class="testimonial-dot" data-index="3" aria-label="Testimonial 4"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section" id="cta-section">
+    <div class="cta-bg">
+      <img src="images/wedding-venue.png" alt="Wedding venue at Green Farm Resort">
+    </div>
+    <div class="cta-overlay"></div>
+    <div class="cta-content reveal">
+      <span class="subtitle" style="color: var(--color-primary-light);">Plan Your Visit</span>
+      <h2>Your Dream Getaway Awaits</h2>
+      <p>Whether it's a romantic escape, a family vacation, or a grand celebration — Green Farm & Resort is the destination where your dreams come to life.</p>
+      <div class="hero-buttons">
+        <a href="#booking-bar" class="btn btn-primary" id="cta-book">Book Your Stay</a>
+        <a href="tel:+919876543210" class="btn btn-outline" id="cta-call">Call Us Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Green <span>Farm</span> & Resort</a>
+          <p>A premium luxury farmstay and resort nestled amidst lush green landscapes. We offer an extraordinary blend of nature, luxury, and heartfelt hospitality.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook" id="social-fb">f</a>
+            <a href="#" aria-label="Instagram" id="social-ig">📷</a>
+            <a href="#" aria-label="Twitter" id="social-tw">𝕏</a>
+            <a href="#" aria-label="YouTube" id="social-yt">▶</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <nav class="footer-links" id="footer-links">
+            <a href="#about">About Us</a>
+            <a href="#rooms">Our Rooms</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#experiences">Experiences</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#testimonials">Reviews</a>
+          </nav>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <nav class="footer-links" id="footer-services">
+            <a href="#">Wedding Planning</a>
+            <a href="#">Corporate Events</a>
+            <a href="#">Spa & Wellness</a>
+            <a href="#">Farm Tours</a>
+            <a href="#">Adventure Activities</a>
+            <a href="#">Restaurant</a>
+          </nav>
+        </div>
+        <div class="footer-column">
+          <h4>Contact Us</h4>
+          <div class="footer-contact" id="footer-contact">
+            <p>
+              <span class="icon">📍</span>
+              Green Farm & Resort, NH-4 Highway,<br>Near Scenic Valley, India
+            </p>
+            <p>
+              <span class="icon">📞</span>
+              +91 98765 43210
+            </p>
+            <p>
+              <span class="icon">✉</span>
+              reservations@greenfarmresort.com
+            </p>
+            <p>
+              <span class="icon">🕐</span>
+              Check-in: 2:00 PM | Check-out: 11:00 AM
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Green Farm & Resort. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Cancellation Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- JavaScript -->
+  <script>
+    // ===== Preloader =====
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('preloader').classList.add('loaded');
+      }, 1200);
+    });
+
+    // ===== Header Scroll Effect =====
+    const header = document.getElementById('site-header');
+    const backToTop = document.getElementById('back-to-top');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 80) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+
+      if (window.scrollY > 600) {
+        backToTop.classList.add('visible');
+      } else {
+        backToTop.classList.remove('visible');
+      }
+    });
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ===== Mobile Menu =====
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    const navOverlay = document.getElementById('nav-overlay');
+
+    function toggleMenu() {
+      menuToggle.classList.toggle('active');
+      navMenu.classList.toggle('open');
+      navOverlay.classList.toggle('visible');
+      document.body.style.overflow = navMenu.classList.contains('open') ? 'hidden' : '';
+    }
+
+    menuToggle.addEventListener('click', toggleMenu);
+    navOverlay.addEventListener('click', toggleMenu);
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (navMenu.classList.contains('open')) {
+          toggleMenu();
+        }
+      });
+    });
+
+    // ===== Active Nav Link on Scroll =====
+    const sections = document.querySelectorAll('section[id]');
+    
+    window.addEventListener('scroll', () => {
+      const scrollPos = window.scrollY + 200;
+      
+      sections.forEach(section => {
+        const top = section.offsetTop;
+        const height = section.offsetHeight;
+        const id = section.getAttribute('id');
+        
+        if (scrollPos >= top && scrollPos < top + height) {
+          navMenu.querySelectorAll('a').forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${id}`) {
+              link.classList.add('active');
+            }
+          });
+        }
+      });
+    });
+
+    // ===== Testimonials Slider =====
+    const testimonials = document.querySelectorAll('.testimonial-item');
+    const dots = document.querySelectorAll('.testimonial-dot');
+    let currentTestimonial = 0;
+    let testimonialInterval;
+
+    function showTestimonial(index) {
+      testimonials.forEach(t => t.classList.remove('active'));
+      dots.forEach(d => d.classList.remove('active'));
+      testimonials[index].classList.add('active');
+      dots[index].classList.add('active');
+      currentTestimonial = index;
+    }
+
+    function nextTestimonial() {
+      const next = (currentTestimonial + 1) % testimonials.length;
+      showTestimonial(next);
+    }
+
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        clearInterval(testimonialInterval);
+        showTestimonial(parseInt(dot.dataset.index));
+        testimonialInterval = setInterval(nextTestimonial, 5000);
+      });
+    });
+
+    testimonialInterval = setInterval(nextTestimonial, 5000);
+
+    // ===== Scroll Reveal Animations =====
+    const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+        }
+      });
+    }, {
+      threshold: 0.15,
+      rootMargin: '0px 0px -60px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // ===== Set today's date as min for booking =====
+    const today = new Date().toISOString().split('T')[0];
+    const checkinInput = document.getElementById('checkin');
+    const checkoutInput = document.getElementById('checkout');
+    
+    if (checkinInput) {
+      checkinInput.min = today;
+      checkinInput.value = today;
+    }
+    
+    if (checkoutInput) {
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      checkoutInput.min = tomorrow.toISOString().split('T')[0];
+      checkoutInput.value = tomorrow.toISOString().split('T')[0];
+    }
+
+    // ===== Booking Form =====
+    document.getElementById('booking-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you for your interest! Our team will contact you shortly to confirm your reservation.');
+    });
+
+    // ===== Smooth counter animation for stats =====
+    const statNumbers = document.querySelectorAll('.stat-number');
+    let statAnimated = false;
+
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !statAnimated) {
+          statAnimated = true;
+          statNumbers.forEach(stat => {
+            const text = stat.textContent;
+            const hasPlus = text.includes('+');
+            const hasDot = text.includes('.');
+            const target = parseFloat(text.replace('+', ''));
+            const duration = 2000;
+            const start = performance.now();
+
+            function animate(currentTime) {
+              const elapsed = currentTime - start;
+              const progress = Math.min(elapsed / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              
+              let current;
+              if (hasDot) {
+                current = (target * eased).toFixed(1);
+              } else {
+                current = Math.floor(target * eased);
+              }
+              
+              stat.textContent = current + (hasPlus ? '+' : '');
+              
+              if (progress < 1) {
+                requestAnimationFrame(animate);
+              }
+            }
+
+            requestAnimationFrame(animate);
+          });
+        }
+      });
+    }, { threshold: 0.5 });
+
+    const aboutStats = document.querySelector('.about-stats');
+    if (aboutStats) statsObserver.observe(aboutStats);
+
+    // ===== Parallax effect on hero =====
+    window.addEventListener('scroll', () => {
+      const hero = document.querySelector('.hero-bg img');
+      if (hero && window.scrollY < window.innerHeight) {
+        hero.style.transform = `scale(${1.05 + window.scrollY * 0.0001}) translateY(${window.scrollY * 0.3}px)`;
+      }
+    });
+  </script>
+</body>
+</html>
